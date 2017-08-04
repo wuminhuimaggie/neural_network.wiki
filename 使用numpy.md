@@ -53,5 +53,18 @@ PS: ndarray.T只能完全翻转，但transpose可以对原本矩阵的纬度重�
    `np.exp(a)`  
 *  一个数组最大元素的下标  
   `a = [1, 2, 3, 4, 3, 2, 1] `   
-  `np.argmax(a)`   
-  
+  `np.argmax(a)` 
+
+4. numpy.vectorize
+   将一个函数能接受一个数组的数据，并且一个一个处理，本质上是调用for来处理数组的每一个数据
+   >>> def myfunc(a, b):  
+   ...     "Return a-b if a>b, otherwise return a+b"  
+   ...     if a > b:  
+   ...         return a - b  
+   ...     else:  
+   ...         return a + b  
+   >>> vfunc = np.vectorize(myfunc)  
+   >>> vfunc([1, 2, 3, 4], 2)  
+       array([3, 4, 1, 2])  
+
+
