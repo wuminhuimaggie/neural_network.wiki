@@ -68,3 +68,8 @@ PS: ndarray.T只能完全翻转，但transpose可以对原本矩阵的纬度重�
        array([3, 4, 1, 2])  
 
 
+***
+
+查找numpy的include和lib目录  
+  $(dir $(shell python -c 'import numpy.core; print(numpy.core.__file__)'))/include  
+  $(shell brew --prefix numpy)/lib  
