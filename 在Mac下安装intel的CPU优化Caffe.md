@@ -1,2 +1,0 @@
-mac下安装mkldnn会出现问题，在Makefile注释调mkldnn相关的语句
-
